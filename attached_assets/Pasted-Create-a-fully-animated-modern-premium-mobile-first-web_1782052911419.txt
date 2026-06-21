@@ -1,0 +1,88 @@
+Create a **fully animated, modern, premium, mobile-first website** for **National Coaching Academy (NCA), Mardan**.
+
+### Academy Information
+
+* Name: National Coaching Academy (NCA)
+* Location: Korugh Choke, Mill Bypass Road, Mardan, Pakistan
+* Phone: +92 311 1309121, +92 300 5369121
+* Email: [zawarchemical123@gmail.com](mailto:zawarchemical123@gmail.com)
+
+### Design Requirements
+
+* Ultra-modern educational website
+* Fully responsive (Mobile, Tablet, Desktop)
+* Smooth scrolling and section transitions
+* Glassmorphism + modern gradients
+* Fast loading and SEO-friendly
+* No blinking WhatsApp button
+* Premium UI/UX
+
+### Colors & Fonts
+
+* Primary: Royal Blue (#2563EB)
+* Secondary: Indigo (#4F46E5)
+* Accent: Cyan (#06B6D4)
+* Font: Montserrat (Headings), Poppins (Subheadings), Inter (Body)
+
+### Hero Section
+
+Background with successful students, books, graduation caps, and floating educational elements.
+
+Headline:
+**"Shape Your Future With Excellence"**
+
+Subheadline:
+Professional coaching, expert faculty, and proven academic success.
+
+Buttons:
+
+* Apply Now
+* Explore Programs
+
+### Sections
+
+1. About NCA
+2. Programs (Matric, FSc, ICS, ICOM, Entry Test, Spoken English)
+3. Why Choose Us
+4. Expert Faculty
+5. Student Reviews Slider
+6. Results & Achievements Counters
+7. Gallery
+8. Admission Process Timeline
+9. Contact & Admission Form
+10. Location Map
+11. Footer
+
+### Contact Form
+
+Fields:
+
+* Student Name
+* Parent Name
+* Phone Number
+* Email
+* Program
+* Message
+
+### Social Media
+
+Create proper clickable social media icons.
+
+IMPORTANT:
+
+* Use actual URLs from the provided social links, not placeholders (#).
+* All Facebook, YouTube, Instagram, and future social links must open correctly in a new tab.
+* Verify every link is connected and functional.
+
+### Animations
+
+* Scroll reveal effects
+* Floating academic icons
+* Animated counters
+* Hover effects
+* Smooth card animations
+* Section fade-ins
+
+### Final Goal
+
+The website should look like a top international academy website that instantly builds trust, attracts students and parents, and increases admissions.

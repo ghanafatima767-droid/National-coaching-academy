@@ -1,0 +1,14 @@
+[build]
+  command   = "pnpm --filter @workspace/nca-website run build"
+  publish   = "artifacts/nca-website/dist/public"
+
+[build.environment]
+  NODE_VERSION = "24"
+  PNPM_VERSION = "10"
+  BASE_PATH    = "/"
+  NODE_ENV     = "production"
+
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200

@@ -1,5 +1,5 @@
 [build]
-  command   = "pnpm --filter @workspace/nca-website run build"
+  command   = "pnpm install --frozen-lockfile && pnpm --filter @workspace/nca-website run build"
   publish   = "artifacts/nca-website/dist/public"
 
 [build.environment]
